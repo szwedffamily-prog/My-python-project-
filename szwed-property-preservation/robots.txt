@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cdn.statically.io/gh/szwedffamily-prog/My-python-project-/main/szwed-property-preservation/sitemap.xml
